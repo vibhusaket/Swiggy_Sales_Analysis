@@ -47,8 +47,7 @@ The dataset contains **197,000+ records** and **24,400+ orders**, including:
 
 ## Dashboard Preview
 
-![Dashboard Preview](Swiggy%20Sales.png)
-
+![Dashboard](Dashboard%20Screenshot.png)
 ---
 
 ## Key Performance Indicators (KPIs)
